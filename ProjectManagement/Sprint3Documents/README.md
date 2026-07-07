@@ -1,4 +1,4 @@
-# Sprint 3 Belgeleri
+# Sprint 1 Belgeleri
 
-Bu klasör Sprint 3 sırasında oluşturulan tüm belgeleri içerir:
+Bu klasör Sprint 1 sırasında oluşturulan tüm belgeleri içerir:
 
