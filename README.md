@@ -121,11 +121,6 @@ Müşteri yorumları doğal dil işleme (NLP) teknikleri kullanılarak analiz ed
 
 ---
 
-# 📊 Proje Görselleri
-
-> Dashboard ekran görüntüleri ve analiz grafikleri buraya eklenecektir.
----
-
 # 🛠 Kullanılan Teknolojiler
 
 ### Programlama
