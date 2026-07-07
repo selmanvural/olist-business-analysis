@@ -64,6 +64,63 @@ Dashboard sayesinde satış müdürleri, kategori yöneticileri ve veri analistl
 
 ---
 
+# 🚀 Sprint 1 – Veri Hazırlama ve Keşifsel Veri Analizi (EDA)
+
+## 🎯 Sprint Hedefi
+
+Bu sprint kapsamında Olist E-Commerce veri seti projeye entegre edilmiş, veri temizleme ve ön işleme süreçleri tamamlanmış, keşifsel veri analizi (EDA) gerçekleştirilmiş ve ilk iş zekâsı çıktıları oluşturulmuştur.
+
+Sprint sonunda satış performansı, müşteri davranışları ve coğrafi dağılım hakkında temel içgörüler elde edilerek sonraki analizler için sağlam bir veri altyapısı hazırlanmıştır.
+
+## ✅ Tamamlanan Görevler
+
+| Görev ID | Görev | Durum |
+|----------|--------|--------|
+| USR-01 | Ham veri setlerinin (CSV) projeye yüklenmesi | ✅ Tamamlandı |
+| USR-02 | Tarih alanlarının `datetime` formatına dönüştürülmesi | ✅ Tamamlandı |
+| USR-03 | Coğrafi verilerin temizlenmesi ve lokasyon optimizasyonu | ✅ Tamamlandı |
+| USR-04 | Aylık sipariş ve gelir trendlerinin analiz edilmesi | ✅ Tamamlandı |
+| USR-05 | Brezilya haritası üzerinde satış yoğunluğu analizinin oluşturulması | ✅ Tamamlandı |
+| USR-06 | Müşteri yorumlarının temizlenmesi ve NLP Trigram analizinin gerçekleştirilmesi | ✅ Tamamlandı |
+
+---
+
+## 📊 Sprint 1 Çıktıları
+
+Sprint boyunca gerçekleştirilen analizlerden elde edilen başlıca çıktılar aşağıda sunulmuştur.
+
+### 📈 Görsel 1 — Aylık Sipariş ve Gelir Analizi
+
+<p align="center">
+  <img src="ProjectManagments/Sprint1Documents/Gorsel1.png" width="900">
+</p>
+
+Bu analiz ile sipariş hacmi ve toplam gelir aylık bazda incelenerek satış trendleri ve dönemsel değişimler değerlendirilmiştir.
+
+---
+
+### 🌎 Görsel 2 — Brezilya Satış Yoğunluk Haritası
+
+<p align="center">
+  <img src="ProjectManagments/Sprint1Documents/Gorsel2.png" width="900">
+</p>
+
+Siparişlerin Brezilya genelindeki coğrafi dağılımı analiz edilerek müşteri yoğunluğunun bulunduğu bölgeler görselleştirilmiştir.
+
+---
+
+### 💬 Görsel 3 — NLP Trigram Analizi
+
+<p align="center">
+  <img src="ProjectManagments/Sprint1Documents/Gorsel3.png" width="900">
+</p>
+
+Müşteri yorumları doğal dil işleme (NLP) teknikleri kullanılarak analiz edilmiş ve en sık kullanılan trigram ifadeleri belirlenmiştir.
+
+---
+
+---
+
 # 📊 Proje Görselleri
 
 > Dashboard ekran görüntüleri ve analiz grafikleri buraya eklenecektir.
