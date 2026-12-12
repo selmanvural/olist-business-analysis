@@ -30,9 +30,9 @@ Proje yalnızca geçmiş satışları özetlemek yerine; **tekil müşteri tutun
 
 ## Panel Ekran Görüntüleri
 
-### 1. Genel Bakış & Aylık Satış Trendi
+### 1. Genel Bakış, Aylık Satış Trendi & Ödeme Kırılımı
 ![Genel Bakış ve KPI Kartları](assets/01_overview.png)
-![Aylık Trend, Kategoriler ve Risk Özeti](assets/02_trends_categories.png)
+![Kategoriler ve Ödeme Yöntemi Dağılımı](assets/02_trends_categories.png)
 
 ### 2. Kohort Tutundurma & RFM Segmentasyonu
 ![Aylık Kohort Tutundurma Matrisi](assets/03_cohort_retention.png)
@@ -43,16 +43,23 @@ Proje yalnızca geçmiş satışları özetlemek yerine; **tekil müşteri tutun
 ### 4. Minimum Sepet Tutarı (MOV) Finansal Senaryo Simülasyonu
 ![MOV Senaryo Simülasyonu](assets/05_mov_scenario.png)
 
+### 5. A/B Testi Örneklem & Süre Planlayıcı (Güç Eğrisi)
+![A/B Testi ve Güç Eğrisi](assets/06_ab_power_planner.png)
+
+### 6. Operasyonel Anomali & Eyalet/Satıcı SLA Alarmları
+![Operasyonel Anomali ve SLA Alarmları](assets/07_anomaly_alerts.png)
+
 ---
 
 ## Uygulama Modülleri
 
-1. **Kısa Özet:** Tarih aralığına göre güncellenen 6 ana KPI, aylık ciro & sipariş trendi, en güçlü 10 kategori ve önceliklendirilmiş risk listesi.
+1. **Kısa Özet:** Tarih aralığına göre güncellenen 6 ana KPI, dinamik bulgu kartları, aylık ciro & sipariş trendi, en güçlü 10 kategori ve ödeme yöntemi / taksit dağılımı.
 2. **Müşteri Kaybı:** İlk sipariş sonrası 1–12. ayları kapsayan kohort tutundurma ısı haritası, Olist'in düşük tekrar satın alma yapısına göre kalibre edilmiş RFM segmentasyonu ve yüksek harcamalı riskli müşteri önceliklendirmesi.
 3. **Operasyon:** Zamanında vs. geciken teslimat puan karşılaştırması, minimum sipariş eşiği uygulanmış satıcı SLA dağılım grafiği (küçük örneklem yanlılığına karşı) ve p50 / p75 / p90 teslimat süreleri.
 4. **Senaryo (What-If):** Minimum sepet tutarı (MOV), sepet tamamlama oranı (upsell), komisyon oranı ve sipariş başı operasyon maliyeti parametreleriyle net kâr/zarar şelale (waterfall) analizi.
-5. **Deneme Planı (A/B Test):** İki gruplu iki yönlü z-testi yaklaşımıyla (%95 güven, %80 hedef güç) seçilen metrik için grup başına gerekli örneklem büyüklüğü ve planlanan örneklemle erişilen istatistiksel güç hesabı.
-6. **Erken Uyarılar & İyileştirme Fırsatları:** Ayarlanabilir risk eşiğiyle kritik sinyallerin ayıklanması, yüksek potansiyelli satıcı/kategori skorlaması ve geri kazanılabilir `At Risk` müşteri listesi.
+5. **Deneme Planı (A/B Test):** Hazır iş senaryoları, Olist'in son aktif dönem günlük sipariş hızına (~220 sipariş/gün) göre tahmini test süresi (gün/hafta) ve interaktif istatistiksel güç eğrisi.
+6. **Erken Uyarılar:** Ayarlanabilir gecikme (%) ve düşük puan eşikleriyle aylık kriz anomali grafiği (Şubat–Mart 2018 gecikme krizi dahil), eyalet bazlı SLA alarm grafiği ve risk altındaki ciroyu gösteren satıcı / eyalet / kategori alarm listeleri.
+7. **İyileştirme Fırsatları:** Yüksek potansiyelli satıcı ve kategori skorlaması ile geri kazanım önceliği yüksek `At Risk` müşteri listesi.
 
 ---
 
