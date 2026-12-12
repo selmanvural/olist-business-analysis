@@ -1,5 +1,9 @@
 # Olist E-Ticaret Veri Analizi ve Karar Destek Paneli
 
+[![Canlı Paneli Aç](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://olist-analytics-selman.streamlit.app/)
+
+> **Canlı Etkileşimli Panel:** https://olist-analytics-selman.streamlit.app/
+
 Brezilya merkezli [Olist E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) içindeki 8 ilişkisel tabloyu (99.441 sipariş, 96.096 tekil müşteri, 3.095 satıcı) Python ve SQL ile temizleyip birleştirerek oluşturduğum interaktif veri analizi ve karar destek uygulaması.
 
 Proje yalnızca geçmiş satışları özetlemek yerine; **tekil müşteri tutundurma (kohort + RFM)**, **satıcı teslimat SLA analizi**, **Minimum Sepet Tutarı (MOV) finansal senaryo simülasyonu** ve **A/B testi örneklem/güç planlaması** modüllerini tek arayüzde birleştirir.
