@@ -1,0 +1,17 @@
+# Python / Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local raw datasets & temporary backups (compressed Parquet files live in data/)
+*.csv
+adminroot.txt
+dashboard - Kopya.py
+
+# Legacy sprint folder & OS/editor files
+ProjectManagments/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
